@@ -1,0 +1,4 @@
+c:\users\windows.10\documents\visual studio 2010\Projects\LibraryOOP\LibraryOOP\bin\Debug\LibraryOOP.exe
+c:\users\windows.10\documents\visual studio 2010\Projects\LibraryOOP\LibraryOOP\bin\Debug\LibraryOOP.pdb
+c:\users\windows.10\documents\visual studio 2010\Projects\LibraryOOP\LibraryOOP\obj\x86\Debug\LibraryOOP.exe
+c:\users\windows.10\documents\visual studio 2010\Projects\LibraryOOP\LibraryOOP\obj\x86\Debug\LibraryOOP.pdb
